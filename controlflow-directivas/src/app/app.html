@@ -1,0 +1,10 @@
+@if (usuarioLogueado){
+  <div>Bienvenido</div>
+<button (click)="cerrarsesion()">iniciar sesion </button>
+}@else{
+  <div>iniciar sesion</div>
+  <button (click)="iniciarsesion()">cerrar sesion</button>
+}
+
+@for ( producto of productos;
+)
